@@ -22,7 +22,7 @@ uyga@greybox ~/dev/codeisok (master) $
 ```
 ENV MYSQL_ROOT_PASSWORD root
 ```
-Don't forget to change the password in .setup/local/init.sh script as it applies db schema updates from .setup/local/schema.sql file.
+Don't forget to change the password in .setup/local/init.sh script as it applies db schema updates from .setup/local/schema.sql file. Also to make tool working you'll need to specify new DB password in .config/gitphp.conf.php configuration file, see `\GitPHP_Config::DB_PASSWORD` section.
 
 5) Run docker [build](https://docs.docker.com/engine/reference/commandline/build/) command in the repository root to make the image:
 ```
