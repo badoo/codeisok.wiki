@@ -1,0 +1,44 @@
+# Administration
+
+### Who is administrator?
+Availability of this interface depends on config settings and authorisation method you've chosen.
+
+1) For AUTH_METHOD_CROWD and AUTH_METHOD_JIRA authorisation methods administration interface will be enabled for users in group 'gitosis-admin' by default. Name of the group may be changed in .include/Acl.php file:
+```
+uyga@greybox ~/dev/codeisok (master) $ grep 'const GITOSIS_ADMIN_GROUP' .include/Acl.php
+    const GITOSIS_ADMIN_GROUP = 'gitosis-admin';
+uyga@greybox ~/dev/codeisok (master) $
+```
+In few words: those who has 'gitosis-admin' group in JIRA are admins.
+
+2) For AUTH_METHOD_CONFIG authorisation method administration interface will be enabled when configured user has *'admin' => true* option value set in `\GitPHP_Config::CONFIG_AUTH_USER` constant in .config/gitphp.conf.php file.
+
+3) AUTH_METHOD_REDMINE authorisation method doesn't intend to have administration interface enabled yet. But all contributions are welcomed.
+
+### How to find administration interface? 
+Users who have permissions to administer codeisok will have 'Admin' link in top menu next to username and Logout link.
+![admin interface](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_interface.png)
+
+### What can an administrator do?
+There are 3 things to configure trough administration interface: Users, Repositories and Access. In this sections administrators can add, edit and delete all corresponding objects in the system.
+![admin menu](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_menu.png)
+
+
+# Users management
+
+### Create a user
+To be able to clone a repository and work with it administrator has to create a user and give them appropriate permissions.
+![create user](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_create_user.png)
+
+Fields to be filled:
+1) Username - the name of user. Name doesn't need to be ssh compliant as for clone/pull/push/etc universal 'git' user will be used.
+2) Email - email of the user.
+3) Public ssh key - codeisok authorises users with their [ssh public](https://git-scm.com/book/en/v2/Git-on-the-Server-Generating-Your-SSH-Public-Key) keys. Refer to user manual if you don't know what ssh keys are.
+4) Access mode - option to identify what is permitted for user. Modes are:
+   * Normal. When this mode is enabled for user permissions are based on "Access" settings in the interface. By default nothing is permitted and admin should manage access on user<->repository basis.
+   * Everywhere. Users who have this option set will have read/write access to all repositories in the system.
+   * Everywhere-ro. The same as above but read-only access only.
+
+### Edit/Delete an existing user
+To edit or delete an user in the system, you need to find that user in the list and choose appropriate action in "Actions" table column.
+![edit or delete user](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_edit_delete_user.png)

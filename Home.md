@@ -8,4 +8,4 @@ Welcome to the codeisok wiki!
 
 [Authorisation](https://github.com/badoo/codeisok/wiki/Authorisation)
 
-[Get started](https://github.com/badoo/codeisok/wiki/Get-started)
+[Administration](https://github.com/badoo/codeisok/wiki/Administration)
