@@ -6,4 +6,6 @@ Welcome to the codeisok wiki!
 
 [Installation guide](https://github.com/badoo/codeisok/wiki/Installation)
 
+[Authorisation](https://github.com/badoo/codeisok/wiki/Authorisation)
+
 [Get started](https://github.com/badoo/codeisok/wiki/Get-started)
