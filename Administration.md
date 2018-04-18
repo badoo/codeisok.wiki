@@ -73,3 +73,17 @@ Fields to be filled:
 ### Edit an existing repository
 To edit an repository, you need to find that repository in the list and choose appropriate action in "Actions" table column.
 ![edit repository](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_edit_repo.png)
+
+# Access management
+
+Access management in codeisok is based on simple things:
+1) Rules apply to users with "Access mode = Normal" setting.
+2) By default noone has access to repository. Unless repository has "Restricted access = No" setting enabled.
+3) User can have read or write permission to repository. 
+
+Access management can be displayed in 2 modes:
+1) By user. It this more the list is a users list with options available to set. Administrator can choose repository (multiple selection is supported) and grant or restrict access to that repo.
+![access by user](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_access_by_user.png)
+
+2) By repository. In this mode the list is a repositories list with options to set. Administrator can choose user (multiple selection is supported) and grant or restrict access to that user.
+![access by repo](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_access_by_repo.png)
