@@ -1,4 +1,3 @@
-# Installation
 
 1) To make it easy we've based everything on [docker](https://www.docker.com/). So in order to start working with codeisok you need to install docker first. Read [here](https://docs.docker.com/install/) what steps you should perform to install it.
 
