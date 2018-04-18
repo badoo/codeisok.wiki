@@ -42,3 +42,34 @@ Fields to be filled:
 ### Edit/Delete an existing user
 To edit or delete an user in the system, you need to find that user in the list and choose appropriate action in "Actions" table column.
 ![edit or delete user](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_edit_delete_user.png)
+
+
+# Repositories management
+
+### Create a repository
+There are two ways to create a repository by default: by administrator or by users. If you'd like to disallow your users to create new repositories themselves, change in .config/gitphp.conf.php constant value into 'false':
+```
+uyga@greybox ~/dev/codeisok (master) $ git grep ALLOW_USER_CREATE_REPOS .config/gitphp.conf.php
+.config/gitphp.conf.php:    \GitPHP_Config::ALLOW_USER_CREATE_REPOS => true,
+uyga@greybox ~/dev/codeisok (master) $
+```
+
+To create a repository one needs to fill appropriate fields and save changes.
+![create repo](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_create_repo.png)
+
+Fields to be filled:
+1) Project - project name. You new repository will get <project>.git name.
+2) Description - any text describing the repo. Text will be displayed in repos list for everyone.
+3) Category - repositories list supports grouping. Repos in one category will be grouped to one block in the list.
+4) Notify email - all changes made with repository as well as code reviews will be sent to this email address.
+5) Restricted access - option to set access mode for new repository. Values are:
+   * No. Everyone will have access to the repo.
+   * Yes. Access is based on "Access" configuration settings based on user<->repository relations.
+6) Owner(s) - who is owner of the repo. By default owner is set as a current logged user.
+7) Display - should the tool display this repository in the list for everyone or not. Values are:
+   * Yes. Repository will be displayed in the list and accessible trough web-interface.
+   * No. Repository will be hidden in the web-interface.
+
+### Edit an existing repository
+To edit an repository, you need to find that repository in the list and choose appropriate action in "Actions" table column.
+![edit repository](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_edit_repo.png)
