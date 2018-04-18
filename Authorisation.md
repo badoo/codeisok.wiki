@@ -1,4 +1,3 @@
-# Authorisation
 
 Codeisok authorisation is based on AUTH_METHOD_* setting set in .config/gitphp.conf.php file. There are 5 types of authorisation:
 ```
