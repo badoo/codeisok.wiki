@@ -8,7 +8,7 @@ uyga@greybox ~/dev/codeisok (master) $ grep 'const GITOSIS_ADMIN_GROUP' .include
     const GITOSIS_ADMIN_GROUP = 'gitosis-admin';
 uyga@greybox ~/dev/codeisok (master) $
 ```
-In few words: those who has 'gitosis-admin' group in JIRA are admins.
+In few words: those who have 'gitosis-admin' group in JIRA are admins.
 
 2) For AUTH_METHOD_CONFIG authorisation method administration interface will be enabled when configured user has *'admin' => true* option value set in `\GitPHP_Config::CONFIG_AUTH_USER` constant in .config/gitphp.conf.php file.
 
