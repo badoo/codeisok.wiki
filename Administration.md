@@ -35,7 +35,7 @@ Fields to be filled:
 3) Public ssh key - codeisok authorises users with their [ssh public](https://git-scm.com/book/en/v2/Git-on-the-Server-Generating-Your-SSH-Public-Key) keys. Refer to user manual if you don't know what ssh keys are.
 4) Access mode - option to identify what is permitted for user. Modes are:
    * Normal. When this mode is enabled for user permissions are based on "Access" settings in the interface. By default nothing is permitted and admin should manage access on user<->repository basis.
-   * Everywhere. Users who have this option set will have read/write access to all repositories in the system.
+   * Everywhere. Users who have this option set will have read/write access to all repositories in the system. Except repos with `Restricted access = Yes` setting.
    * Everywhere-ro. The same as above but read-only access only.
 
 ### Edit/Delete an existing user
@@ -62,8 +62,8 @@ Fields to be filled:
 3) Category - repositories list supports grouping. Repos in one category will be grouped to one block in the list.
 4) Notify email - all changes made with repository as well as code reviews will be sent to this email address.
 5) Restricted access - option to set access mode for new repository. Values are:
-   * No. Everyone will have access to the repo.
-   * Yes. Access is based on "Access" configuration settings based on user<->repository relations.
+   * No. Permissions are based on "Normal" user mode and user<->repository access basis. Users with "Everywhere/Everywhere-ro" access mode will automatically have access to such repositories.
+   * Yes. Access is based on "Access" configuration settings based on user<->repository relations. Users with "Everywhere/Everywhere-ro" access mode will NOT have access to such repositories.
 6) Owner(s) - who is owner of the repo. By default owner is set as a current logged user.
 7) Display - should the tool display this repository in the list for everyone or not. Values are:
    * Yes. Repository will be displayed in the list and accessible trough web-interface.
