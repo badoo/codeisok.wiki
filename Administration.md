@@ -1,4 +1,3 @@
-# Administration
 
 ### Who is administrator?
 Availability of this interface depends on config settings and authorisation method you've chosen.
