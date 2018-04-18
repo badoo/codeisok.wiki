@@ -12,3 +12,5 @@ Welcome to the codeisok wiki!
 * [Users management](https://github.com/badoo/codeisok/wiki/Administration#users-management)
 * [Repositories management](https://github.com/badoo/codeisok/wiki/Administration#repositories-management)
 * [Access management](https://github.com/badoo/codeisok/wiki/Administration#access-management)
+
+[Get started](https://github.com/badoo/codeisok/wiki/Get-started)
