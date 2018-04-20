@@ -67,5 +67,5 @@ This review mode allows reviewer to review full file contents for any file revis
 3) To "Blob" button in files/folders tree for any code version.
 ![files tree](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_files_tree.png)
 
-Review logic for blobs is similar to [unified](https://github.com/badoo/codeisok/wiki/Code-review#unified-mode) commitdiff review but obviously available for the one file.
+Review logic for blobs is similar to [unified](https://github.com/badoo/codeisok/wiki/Code-review#unified-mode) commitdiff review but obviously available for the one file only.
 ![blob comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_comment.png)
