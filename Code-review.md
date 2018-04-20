@@ -3,7 +3,7 @@ There are 3 ways to make code review for your code in codeisok:
 2) Branchdiff review.
 3) Blob review.
 
-## Commitdiff review
+# Commitdiff review
 Every commit in the tool can be reviewed. To do so you have to find exact commit in log and press "Commitdiff" button.
 
 ![commitdiff button](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_button.png)
