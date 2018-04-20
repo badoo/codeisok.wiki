@@ -36,3 +36,22 @@ Both options are available from the bottom panel in review.
 Multiple lines of code can be commented in codeisok. To do so you need to drag "+" button from start line to the end line of code block you'd like to comment.
 
 ![multiple lines comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_multiple_lines.png)
+
+## Side-by-side mode
+This mode shows two panels with old and new state for every file. Reviewer can add comments to both sides, for changed lines only.
+
+Comments added in side-by-side mode are visible in unified mode and vice versa. 
+
+![sbs comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_sbs_comments.png)
+
+Saving and discarding logic for this mode is the same as for unified mode.
+
+
+# Branchdiff review
+Branchdiff mode works the same as commitdiff but based on difference between [branches in git](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
+
+To view a branchdiff one should navigate to main project dashboard and press "Branchdiff" button in branch context menu.
+
+![branchdiff](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_branchdiff.png)
+
+All other things here working the same way as for [commitdiffs](https://github.com/badoo/codeisok/wiki/Code-review/_edit#commitdiff-review) described above.
