@@ -55,3 +55,17 @@ To view a branchdiff one should navigate to main project dashboard and press "Br
 ![branchdiff](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_branchdiff.png)
 
 All other things here working the same way as for [commitdiffs](https://github.com/badoo/codeisok/wiki/Code-review#commitdiff-review) described above.
+
+# Blob review
+This review mode allows reviewer to review full file contents not depending on commit/branch or files tree. Reviewer may find this mode by clicking to file name.
+1) In commitdiff/branchdiff mode.
+![file link](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_file_link.png)
+
+2) In commit details in changed files list.
+![commit details](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_commit_files.png)
+
+3) In files/folders tree for any code version.
+![files tree](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_files_tree.png)
+
+Review logic for blobs is similar to [unified](https://github.com/badoo/codeisok/wiki/Code-review#unified-mode) commitdiff review but obviously available for the one file.
+![blob comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_comment.png)
