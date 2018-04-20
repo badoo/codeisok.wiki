@@ -1,7 +1,8 @@
-There are 3 ways to make code review for your code in codeisok:
+There are 4 ways to make code review for your code in codeisok:
 1) Commitdiff review.
 2) Branchdiff review.
 3) Blob review.
+4) Review for diffs between two commits in log.
 
 # Commitdiff review
 Every commit in the tool can be reviewed. To do so you have to find exact commit in log and press "Commitdiff" button.
@@ -69,3 +70,13 @@ This review mode allows reviewer to review full file contents for any file revis
 
 Review logic for blobs is similar to [unified](https://github.com/badoo/codeisok/wiki/Code-review#unified-mode) commitdiff review but obviously available for the one file only.
 ![blob comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_blob_comment.png)
+
+# Review for diff between two commits
+To see what was changed between two commits in the stream and to be able to comment such changes, reviewer has to:
+1) Select first commit to diff
+![select first commit](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_diff_between_commits.png)
+
+2) Press "Diff with selected" button in context menu for another commit
+![select second commit](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_diff_between_commits_second.png)
+
+All other things here working the same way as for [commitdiffs](https://github.com/badoo/codeisok/wiki/Code-review#commitdiff-review) described above.
