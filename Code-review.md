@@ -33,3 +33,6 @@ Both options are available from the bottom panel in review.
 
 ![comment message](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_finish_review.png)
 
+Multiple lines of code can be commented in codeisok. To do so you need to drag "+" button from start line to the end line of code block you'd like to comment.
+
+![multiple lines comment](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_multiple_lines.png)
