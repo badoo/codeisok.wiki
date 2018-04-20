@@ -1,0 +1,35 @@
+There are 3 ways to make code review for your code in codeisok:
+1) Commitdiff review.
+2) Branchdiff review.
+3) Blob review.
+
+## Commitdiff review
+Every commit in the tool can be reviewed. To do so you have to find exact commit in log and press "Commitdiff" button.
+
+![commitdiff button](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_button.png)
+
+The tool will navigate you to "Commitdiff" page where you will see all files changed in commit with few options to make your code browsing and code review convenient.
+
+## Unified mode
+Code may be viewed in unified mode, side-by-side and plain text mode. Also there is "Treediff" option available for unified and side-by-side modes to display changed files as a thee.
+
+![unified mode](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_page.png)
+
+Unified mode is a default mode displaying code the same way as [git show](https://git-scm.com/docs/git-show) command does. 
+
+To review line of code in this mode you need to click "+" button next to particular line of code you'd like to comment.
+
+![comment line](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_comment_line.png)
+
+Leave your message on opened popup, pay attention to bottom pane with review name. If your branch name or commit message contains mask of tickets in tracker (JIRA or Redmine) codeisok will complete "Review name" field automatically. If not, you'll have to specify review name manually. 
+
+![comment message](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_comment_message.png)
+
+Review name will automatically connect your code review to ticket in tracker (if ticket exists in the system of course). It will post comments in ticket and draw links to your tracker in code review pages and emails.
+
+One can add as many comments as required, any comment may be amended or deleted. When code review is done it's necessary to finish it. Or discard all code review if you changed your mind.
+
+Both options are available from the bottom panel in review.
+
+![comment message](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_finish_review.png)
+
