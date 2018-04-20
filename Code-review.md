@@ -54,4 +54,4 @@ To view a branchdiff one should navigate to main project dashboard and press "Br
 
 ![branchdiff](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_branchdiff.png)
 
-All other things here working the same way as for [commitdiffs](https://github.com/badoo/codeisok/wiki/Code-review/_edit#commitdiff-review) described above.
+All other things here working the same way as for [commitdiffs](https://github.com/badoo/codeisok/wiki/Code-review#commitdiff-review) described above.
