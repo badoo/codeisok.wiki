@@ -11,7 +11,7 @@ Every commit in the tool can be reviewed. To do so you have to find exact commit
 The tool will navigate you to "Commitdiff" page where you will see all files changed in commit with few options to make your code browsing and code review convenient.
 
 ## Unified mode
-Code may be viewed in unified mode, side-by-side and plain text mode. Also there is "Treediff" option available for unified and side-by-side modes to display changed files as a thee.
+Code may be viewed in unified mode, side-by-side and plain text mode. Also there is "Treediff" option available for unified and side-by-side modes to display changed files as a tree.
 
 ![unified mode](https://raw.githubusercontent.com/wiki/badoo/codeisok/review_commitdiff_page.png)
 
