@@ -73,6 +73,36 @@ Fields to be filled:
 To edit an repository, you need to find that repository in the list and choose appropriate action in "Actions" table column.
 ![edit repository](https://raw.githubusercontent.com/wiki/badoo/codeisok/administration_edit_repo.png)
 
+### How to add an existing repo into codeisok?
+Imagine you already have a repo you would like to add into codeisok tool. It's easy, just follow these steps:
+1) Create new repo in codeisok interface. It's doesn't matter how to do this - via admin interface or from projects list. Newly created repo will be empty.
+2) Grant [permissions](https://github.com/badoo/codeisok/wiki/Administration#access-management) for new repo for those who will work with it. If you are going to push all changes you already have, you'll require "write" permissions to do so.
+3) Go to your existing repo folder and change [origin url](https://git-scm.com/docs/git-remote) (or add additional one).
+4) Push your repo history into new added remote url.
+5) Voila, all done. Repo is added.
+
+```
+uyga@greybox ~/dev  $ git clone https://github.com/badoo/soft-mocks.git
+Cloning into 'soft-mocks'...
+remote: Counting objects: 1224, done.
+remote: Compressing objects: 100% (10/10), done.
+remote: Total 1224 (delta 1), reused 4 (delta 1), pack-reused 1212
+Receiving objects: 100% (1224/1224), 407.21 KiB | 0 bytes/s, done.
+Resolving deltas: 100% (517/517), done.
+Checking connectivity... done.
+uyga@greybox ~/dev  $ cd soft-mocks/
+uyga@greybox ~/dev/soft-mocks (master) $ git remote set-url origin git@localhost:soft-mocks.git
+uyga@greybox ~/dev/soft-mocks (master) $ git push origin master
+Counting objects: 1204, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (587/587), done.
+Writing objects: 100% (1204/1204), 377.42 KiB | 0 bytes/s, done.
+Total 1204 (delta 511), reused 1204 (delta 511)
+To git@localhost:sm.git
+ * [new branch]      master -> master
+uyga@greybox ~/dev/soft-mocks (master) $
+```
+
 # Access management
 
 Access management in codeisok is based on simple things:
